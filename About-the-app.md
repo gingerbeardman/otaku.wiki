@@ -11,4 +11,4 @@
 - Set one search term globally for all sites
 - Uses one app to manage multiple sites
 - Some sites don't have an app, so win-win!
-- it's tiny ~200KB download (~400KB installed)
+- Tiny and optimised ~200KB download (~400KB installed)
