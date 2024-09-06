@@ -1,1 +1,3 @@
-The app is just a little web browser front end to several existing sites, so you deal with those websites directly and they do the shipping.
+The app is just an optimised web browser front end to several existing sites.
+
+So you deal with those websites directly, they take your money, and they do the shipping.
