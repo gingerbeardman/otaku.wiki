@@ -1,0 +1,1 @@
+The app is just a little web browser front end to several existing sites, so you deal with those websites directly and they do the shipping.
