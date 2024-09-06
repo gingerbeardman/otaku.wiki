@@ -1,5 +1,5 @@
 ## SF Symbols
-- The app uses SF Symbols to approximate the logo of each site.
+- The app uses SF Symbols to approximate the logo of each supported site
 
 ## Positives
 - Keeps the app small
