@@ -7,7 +7,7 @@
 - The currently selected Search Term is used across all tabs - time saver!
 - Use the tab bar to easily search each site for the same Search Term
 
-## USPs
+## Unique Selling Points
 - Set one search term globally for all sites
 - Uses one app to manage multiple sites
 - Some sites don't have an app, so win-win!
