@@ -5,13 +5,13 @@
 - Swipe from left edge to go back
 - Swipe from right edge to go forwards
 
-## Reload page
+## Reload tab
 - Double-tap on a tab
 
-## Share page
-- Long press on a tab
+## Share tab
+- Long press on a tab will open Share Sheet
 
-## Quick access to search terms
+## Quick access to Search Terms
 - More > Search Terms > (set search term) > Tab
-- that is, don't go back to "More" after choosing a search term
+- that is, don't press "< More" after choosing a Search Term
 
