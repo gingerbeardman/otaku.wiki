@@ -2,7 +2,7 @@ The following Japanese shopping websites are supported:
 - Buyee
 - Fril (Rakuten)
 - FromJapan (One Map)
-- HOYOYO
+- HOYOYO (World)
 - Jauce
 - Mercari Japan
 - Remambo
