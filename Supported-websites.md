@@ -1,4 +1,4 @@
-The following Japanese shopping websites are supported:
+## Supported
 - Buyee
 - Fril (Rakuten)
 - FromJapan (One Map)
@@ -13,7 +13,8 @@ The following Japanese shopping websites are supported:
 - Yahoo! Auctions JAPAN
 - ZenMarket
 
-Coming soon
+## Coming soon
 - Amazon Japan
 
+## Requests
 Please feel free to suggest any others in [Discussions](https://github.com/gingerbeardman/otaku/discussions/new?category=shops)
