@@ -4,6 +4,7 @@ The following Japanese shopping websites are supported:
 - FromJapan (One Map)
 - HOYOYO (World)
 - Jauce
+- Mbok
 - Mercari Japan
 - Remambo
 - Sendico
