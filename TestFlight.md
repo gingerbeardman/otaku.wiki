@@ -1,0 +1,3 @@
+- An early version of the app is available to test
+- Best for people with prior experience of buying stuff from Japan
+- https://testflight.apple.com/join/kaGUJT9f
