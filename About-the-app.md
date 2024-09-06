@@ -8,6 +8,6 @@
 - Use the tab bar to easily search each site for the same Search Term
 
 ## USPs
-- set one search term globally for all sites
-- uses one app to manage multiple sites
-- some sites don't have an app, so win-win!
+- Set one search term globally for all sites
+- Uses one app to manage multiple sites
+- Some sites don't have an app, so win-win!
