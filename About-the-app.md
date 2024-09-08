@@ -12,3 +12,7 @@
 - Uses one app to manage multiple sites
 - Some sites don't have an app, so win-win!
 - Tiny and optimised ~200KB download (~400KB installed)
+
+## Screen Recording
+
+https://github.com/user-attachments/assets/bb05a23a-956c-4311-b0cb-0637dd7021a7
