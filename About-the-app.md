@@ -1,1 +1,1 @@
-See [README](README.md)
+See [README](https://github.com/gingerbeardman/otaku/blob/main/README.md)
