@@ -23,7 +23,7 @@
 - Sendico
 - ZenMarket
 
-## Other
+## Others
 - Google Search
 - Moby Games
 
