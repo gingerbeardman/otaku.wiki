@@ -1,20 +1,25 @@
 ## Supported
+- Amazon Japan
 - Buyee
+- CD Japan
 - Fril (Rakuten)
 - FromJapan (One Map)
+- Honto
 - HOYOYO (World)
 - Jauce
+- Kinokuniya
+- Kosho
+- Mandarake
 - Mbok
 - Mercari Japan
+- Neokyo
 - Remambo
 - Sendico
 - Suruga-ya
 - Wowma!
 - Yahoo! Auctions JAPAN
+- Yes Asia
 - ZenMarket
 
-## Coming soon
-- Amazon Japan
-
 ## Requests
-Please feel free to suggest any others in [Discussions](https://github.com/gingerbeardman/otaku/discussions/new?category=shops)
+Please feel free to suggest any others in [Issues](https://github.com/gingerbeardman/otaku/issues/new?assignees=gingerbeardman&labels=site&projects=&template=new-site.md&title=)
