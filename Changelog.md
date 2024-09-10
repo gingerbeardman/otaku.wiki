@@ -8,6 +8,7 @@ General system stability improvements were made to enhance the user's experience
 * Add site: Discogs
 * Add site: GameFAQs
 * Add site: OFF MALL
+* Fix: avoid sharing non-existent URL
 
 ## 240910
 * Add site: Honto
