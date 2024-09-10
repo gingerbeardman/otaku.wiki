@@ -15,3 +15,5 @@
 - More > Search Terms > (set search term) > Tab
 - that is, don't press "< More" after choosing a Search Term
 
+## Open links in browser
+- Long press on a web page link and choose Open
