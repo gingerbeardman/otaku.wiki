@@ -1,5 +1,14 @@
 General system stability improvements were made to enhance the user's experience. 
 
+## 240911
+* Added: search terms are now editable
+* Added: search terms can now have // comments
+* Add site: 7net
+* Add site: BOOTH
+* Add site: Discogs
+* Add site: GameFAQs
+* Add site: OFF MALL
+
 ## 240910
 * Add site: Honto
 * Add site: Kinokuniya
