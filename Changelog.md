@@ -2,7 +2,7 @@ General system stability improvements were made to enhance the user's experience
 
 If you're seeing any crashes please get in touch!
 
-## WIP: 240911
+## 240911
 * Added: search terms are now editable (text and order)
 * Added: search terms can now have comments (use // or -- or ##)
 * Added: More tab now acts as back button if you're in a sub-section
