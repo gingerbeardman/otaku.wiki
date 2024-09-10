@@ -2,7 +2,7 @@ General system stability improvements were made to enhance the user's experience
 
 ## WIP: 240911
 * Added: search terms are now editable (text and order)
-* Added: search terms can now have comments (// or -- or ##)
+* Added: search terms can now have comments (use // or -- or ##)
 * Add site: 7net
 * Add site: BOOTH
 * Add site: Discogs
