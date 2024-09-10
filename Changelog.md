@@ -1,3 +1,32 @@
-For now check:
-- [Closed Issues](https://github.com/gingerbeardman/otaku/issues?q=is%3Aissue+is%3Aclosed)
-- TestFlight release notes
+General system stability improvements were made to enhance the user's experience. 
+
+## 240910
+* Add site: Honto
+* Add site: Kosho
+* Add site: Mandarake
+* Change: re-organised More screen
+* Custom CSS: improved FromJapan
+* Custom CSS: improved Kpers
+* Fix: better tab restoration on app launch
+
+## 240909
+* Add site: CD Japan
+* Add site: Neokyo
+* Add site: Yes Asia
+* Custom CSS: improved Mercari and HOYOYO so basket and search are always available.
+* Fix: Progress bar no longer stays on screen when interrupted by pressing More.
+* Fix: Aucfan search required EUC encoding—nerd alert!
+
+## 240808
+* Added: Custom CSS view contains badges showing which are active
+* Added: Loading/progress bar
+* Added: Multiple new sites of various types
+* Added: Reset Custom CSS option
+* Change: custom CSS for some sites
+* Change: Split Settings into Custom CSS, Tab Order, Reset now top level
+* Fix: Better state management, so there's a lot less loading
+* Fix: Double-tap to reload and Long-tap to share now work
+* Fix: Links within website now work more reliably
+
+## 240905
+* Initial release
