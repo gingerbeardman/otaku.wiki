@@ -1,27 +1,29 @@
-## Supported
+## Shopping
 - Amazon Japan
-- Buyee
 - CD Japan
 - Fril (Rakuten)
-- FromJapan (One Map)
 - Honto
-- HOYOYO (World)
-- Jauce
 - Kinokuniya
 - Kosho
 - Mandarake
 - Mbok
 - Mercari Japan
-- Neokyo
-- Remambo
-- Sendico
 - Suruga-ya
 - Wowma!
 - Yahoo! Auctions JAPAN
 - Yes Asia
+
+## Proxies
+- Buyee
+- FromJapan (One Map)
+- HOYOYO (World)
+- Jauce
+- Neokyo
+- Remambo
+- Sendico
 - ZenMarket
 
-## Other sites
+## Other
 - Google Search
 - Moby Games
 
