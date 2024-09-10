@@ -5,11 +5,13 @@ If you're seeing any crashes please get in touch!
 ## WIP: 240911
 * Added: search terms are now editable (text and order)
 * Added: search terms can now have comments (use // or -- or ##)
+* Added: more tab now acts as back button if you're in a sub-section
 * Add site: 7net
 * Add site: BOOTH
 * Add site: Discogs
 * Add site: GameFAQs
 * Add site: OFF MALL
+* Custom CSS: now enabled by default
 * Fix: avoid sharing non-existent URL
 
 ## 240910
