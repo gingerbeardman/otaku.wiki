@@ -23,6 +23,11 @@
 - Sendico
 - ZenMarket
 
+## Closed listings
+- Aucfan
+- Kpers
+- Yahoo! Auctions
+
 ## Others
 - Google Search
 - Moby Games
