@@ -2,6 +2,7 @@ General system stability improvements were made to enhance the user's experience
 
 ## 240910
 * Add site: Honto
+* Add site: Kinokuniya
 * Add site: Kosho
 * Add site: Mandarake
 * Change: re-organised More screen
