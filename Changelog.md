@@ -14,8 +14,8 @@ General system stability improvements were made to enhance the user's experience
 * Add site: CD Japan
 * Add site: Neokyo
 * Add site: Yes Asia
-* Custom CSS: improved Mercari and HOYOYO so basket and search are always available.
-* Fix: Progress bar no longer stays on screen when interrupted by pressing More.
+* Custom CSS: improved Mercari and HOYOYO, so basket and search are always available
+* Fix: Progress bar no longer stays on screen when interrupted by pressing More
 * Fix: Aucfan search required EUC encoding—nerd alert!
 
 ## 240808
