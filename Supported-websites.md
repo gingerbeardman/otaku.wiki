@@ -1,5 +1,7 @@
 ## Shopping
+- 7net
 - Amazon Japan
+- BOOTH
 - CD Japan
 - Fril (Rakuten)
 - Honto
@@ -8,6 +10,7 @@
 - Mandarake
 - Mbok
 - Mercari Japan
+- OFF MALL
 - Suruga-ya
 - Wowma!
 - Yahoo! Auctions
@@ -29,6 +32,8 @@
 - Yahoo! Auctions
 
 ## Others
+- Discogs
+- GameFAQs
 - Google Search
 - Moby Games
 
