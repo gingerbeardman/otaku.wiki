@@ -5,7 +5,7 @@ If you're seeing any crashes please get in touch!
 ## WIP: 240911
 * Added: search terms are now editable (text and order)
 * Added: search terms can now have comments (use // or -- or ##)
-* Added: more tab now acts as back button if you're in a sub-section
+* Added: More tab now acts as back button if you're in a sub-section
 * Add site: 7net
 * Add site: BOOTH
 * Add site: Discogs
