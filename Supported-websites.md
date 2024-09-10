@@ -10,7 +10,7 @@
 - Mercari Japan
 - Suruga-ya
 - Wowma!
-- Yahoo! Auctions JAPAN
+- Yahoo! Auctions
 - Yes Asia
 
 ## Proxies
