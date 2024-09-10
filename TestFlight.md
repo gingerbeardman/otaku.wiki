@@ -1,3 +1,4 @@
 - An early version of the app is available to test
+- As with all apps on TestFlight it has been examined and approved by Apple
 - Best for people with prior experience of buying stuff from Japan
 - https://testflight.apple.com/join/kaGUJT9f
