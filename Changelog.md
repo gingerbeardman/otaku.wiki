@@ -2,8 +2,9 @@ General system stability improvements were made to enhance the user's experience
 
 If you're seeing any crashes please get in touch!
 
-## WIP: 240912
+## 240912
 * Add site: Google Images
+* Change: changes to attempt to make loading less boring
 * Fix: search terms edit mode is now more robust and less buggy
 
 ## 240911
