@@ -2,6 +2,10 @@ General system stability improvements were made to enhance the user's experience
 
 If you're seeing any crashes please get in touch!
 
+## WIP: 240912
+* Add site: Google Images
+* Fix: search terms edit mode is now more robust and less buggy
+
 ## 240911
 * Added: search terms are now editable (text and order)
 * Added: search terms can now have comments (use // or -- or ##)
