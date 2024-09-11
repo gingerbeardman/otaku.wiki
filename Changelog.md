@@ -4,7 +4,7 @@ If you're seeing any crashes please get in touch!
 
 ## 240912
 * Add site: Google Images
-* Change: changes to attempt to make loading less boring
+* Change: changes to attempt to make loading quicker and less boring
 * Fix: search terms edit mode is now more robust and less buggy
 
 ## 240911
