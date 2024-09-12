@@ -2,6 +2,10 @@ General system stability improvements were made to enhance the user's experience
 
 If you're seeing any crashes please get in touch!
 
+## 240913
+* Fix: label for Google Images tab (was crashing at launch)
+* Fix: corrected url for BOOTH (was going to Buyee)
+
 ## 240912
 * Add site: Google Images
 * Change: changes to attempt to make loading quicker and less boring
