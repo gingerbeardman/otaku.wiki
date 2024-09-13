@@ -5,7 +5,7 @@ If you're seeing any crashes please get in touch!
 ## 240914
 * Change: ability to sort search terms
 * Change: fallbacks when SF Symbols are missing in iOS <17
-* Change: get ready for in-app purchase to unlock some features
+* Change: get ready for in-app purchase to unlock some features, free in test version
 * Change: welcome screen shows every launch, just for testing
 
 ## 240913
