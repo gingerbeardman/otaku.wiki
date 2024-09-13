@@ -2,10 +2,11 @@ General system stability improvements were made to enhance the user's experience
 
 If you're seeing any crashes please get in touch!
 
-## WIP: 240914
+## 240914
 * Change: ability to sort search terms
 * Change: fallbacks when SF Symbols are missing in iOS <17
 * Change: get ready for in-app purchase to unlock some features
+* Change: welcome screen shows every launch, just for testing
 
 ## 240913
 * Fix: label for Google Images tab (was crashing at launch)
