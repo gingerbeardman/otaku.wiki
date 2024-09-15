@@ -2,6 +2,13 @@ General system stability improvements were made to enhance the user's experience
 
 If you're seeing any crashes please get in touch!
 
+## 240915
+* Add: suffixes for Japan and World in site names where required
+* Add: Change more tab icon when Search Terms is selected
+* Change: YesAsia icon changed to globe centred on East Asia
+* Site add: Google News
+* Site add: Suruga-ya World
+
 ## 240914
 * Change: ability to sort search terms
 * Change: fallbacks when SF Symbols are missing in iOS <17
