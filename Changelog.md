@@ -8,6 +8,7 @@ If you're seeing any crashes please get in touch!
 * Change: YesAsia icon changed to globe centred on East Asia
 * Site add: Google News
 * Site add: Suruga-ya World
+* Fix: guard against out of bounds array access—the last crasher!
 
 ## 240914
 * Change: ability to sort search terms
