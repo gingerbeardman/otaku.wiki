@@ -7,7 +7,7 @@ If you're seeing any crashes please get in touch!
 
 ## 240915
 * Add: suffixes for Japan and World in site names where required
-* Add: Change more tab icon when Search Terms is selected
+* Add: more tab icon changes when Search Terms is selected
 * Change: YesAsia icon changed to globe centred on East Asia
 * Fix: removed unused logging system to speed up launch
 * Fix: guard against out of bounds array access—the last crasher!
