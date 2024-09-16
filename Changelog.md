@@ -5,6 +5,7 @@ If you're seeing any crashes please get in touch!
 ## WIP: 240916
 * Add: translation feature (experimental)
 * Change: tidy up text layout on about screen
+* Fix: make sure URLs are correct after tab re-ordering
 
 ## 240915
 * Add: suffixes for Japan and World in site names where required
