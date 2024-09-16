@@ -2,12 +2,13 @@ General system stability improvements were made to enhance the user's experience
 
 If you're seeing any crashes please get in touch!
 
-## WIP: 240916
+## 240916
 * Add: translation feature (experimental)
 * Change: minimise top navigation size for secondary level tabs
 * Change: tidy up text layout on about screen
 * Change: tweak Mandarake site settings
 * Fix: make sure URLs are correct after tab re-ordering
+* Known issue: translation does not check for supporter status
 
 ## 240915
 * Add: suffixes for Japan and World in site names where required
