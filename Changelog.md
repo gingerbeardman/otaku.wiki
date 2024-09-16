@@ -2,6 +2,9 @@ General system stability improvements were made to enhance the user's experience
 
 If you're seeing any crashes please get in touch!
 
+## 240916
+* Add: translation feature (experimental)
+
 ## 240915
 * Add: suffixes for Japan and World in site names where required
 * Add: Change more tab icon when Search Terms is selected
