@@ -7,6 +7,7 @@ If you're seeing any crashes please get in touch!
 * Change: minimise top navigation size for secondary level tabs
 * Change: tidy up text layout on about screen
 * Fix: make sure URLs are correct after tab re-ordering
+* Fix: tweak Mandarake site settings
 
 ## 240915
 * Add: suffixes for Japan and World in site names where required
