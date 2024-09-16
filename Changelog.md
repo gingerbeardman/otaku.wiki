@@ -4,6 +4,7 @@ If you're seeing any crashes please get in touch!
 
 ## WIP: 240916
 * Add: translation feature (experimental)
+* Change: clean up about screen
 
 ## 240915
 * Add: suffixes for Japan and World in site names where required
