@@ -8,7 +8,7 @@ If you're seeing any crashes please get in touch!
 * Change: tidy up text layout on about screen
 * Change: tweak Mandarake site settings
 * Fix: make sure URLs are correct after tab re-ordering
-* Known issue: translation does not check for supporter status
+* Known issue: translation does not check paid supporter status
 
 ## 240915
 * Add: suffixes for Japan and World in site names where required
