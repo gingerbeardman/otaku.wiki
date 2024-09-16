@@ -4,6 +4,7 @@ If you're seeing any crashes please get in touch!
 
 ## WIP: 240916
 * Add: translation feature (experimental)
+* Change: minimise top navigation size for secondary level tabs
 * Change: tidy up text layout on about screen
 * Fix: make sure URLs are correct after tab re-ordering
 
