@@ -4,8 +4,8 @@ If you're seeing any crashes please get in touch!
 
 ## 240916
 * Add: translation feature (experimental)
-* Change: minimise top navigation size for secondary level tabs
-* Change: tidy up text layout on about screen
+* Change: minimise top navigation size for secondary tabs
+* Change: tidy up text layout on about screen, add more text
 * Change: tweak Mandarake site settings
 * Fix: make sure URLs are correct after tab re-ordering
 * Known issue: translation does not check paid supporter status
