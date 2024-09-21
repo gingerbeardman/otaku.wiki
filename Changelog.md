@@ -1,13 +1,13 @@
 General system stability improvements were made to enhance the user's experience. 
 
-If you're seeing any crashes please get in touch!
+If you are encountering a crash, please delete and reinstall the app. Thanks!
 
 ## 240921
-* Add: in-app purchase view (free in test, preliminary pricing, feedback appreciated)
+* Add: in-app purchase view (free during test, preliminary pricing—feedback appreciated)
 * Add: tab order is now saved between launches
 * Add: import and export of search terms
 * Change: translation now checks for paid supporter status
-* Change: optimised tab reloading futher
+* Change: Change: even more optimised tab reloading
 * Tested: iOS 18 all well and good
 
 ## 240916
