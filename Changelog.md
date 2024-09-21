@@ -5,6 +5,7 @@ If you're seeing any crashes please get in touch!
 ## 240921
 * Add: in-app purchase view (free in test, preliminary pricing, feedback appreciated)
 * Add: tab order is now saved between launches
+* Add: import and export of search terms
 * Change: translation now checks for paid supporter status
 * Change: optimised tab reloading futher
 * Tested: iOS 18 all well and good
