@@ -3,7 +3,7 @@ General system stability improvements were made to enhance the user's experience
 If you're seeing any crashes please get in touch!
 
 ## 240921
-* Add: in-app purchase view (free in test, feedback appreciated)
+* Add: in-app purchase view (free in test, preliminary pricing, feedback appreciated)
 * Add: tab order is now saved between launches
 * Change: translation now checks for paid supporter status
 * Change: optimised tab reloading futher
