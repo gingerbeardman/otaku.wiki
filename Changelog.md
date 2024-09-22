@@ -3,7 +3,7 @@ General system stability improvements were made to enhance the user's experience
 If you are encountering a crash, please delete and reinstall the app. Thanks!
 
 ## 240922
-* Fix: fixed a crasher - thanks to the anonymous reporter!
+* Fix: potential crash involving restoring tabs - thanks to the anonymous reporter!
 * Change: Import/Export buttons are now the correct accent colour
 
 ## 240921
