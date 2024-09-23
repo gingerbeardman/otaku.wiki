@@ -5,7 +5,7 @@ If you are encountering a crash, please delete and reinstall the app. Thanks!
 ## 240923
 * Add: localisations for French and Japanese
 * Change: automatically dismiss purchase view on success and restore
-* Change: further improvements to help avoid crashes restoring state
+* Change: further improvements to help avoid crashes whilst restoring state
 
 ## 240922
 * Fix: addressed potential crash involving restoring/reloading - thanks to the anonymous reporter!
