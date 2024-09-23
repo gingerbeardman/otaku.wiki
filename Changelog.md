@@ -2,6 +2,11 @@ General system stability improvements were made to enhance the user's experience
 
 If you are encountering a crash, please delete and reinstall the app. Thanks!
 
+## 240923
+* Add: localisations for French and Japanese
+* Change: automatically dismiss purchase view on success and restore
+* Change: further improvements to help avoid crashes restoring state
+
 ## 240922
 * Fix: addressed potential crash involving restoring/reloading - thanks to the anonymous reporter!
 * Change: Import/Export buttons are now the correct accent colour
