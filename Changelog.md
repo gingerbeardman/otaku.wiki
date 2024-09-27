@@ -9,6 +9,7 @@ If you are encountering a crash, please delete and reinstall the app. Thanks!
 * Change: default site order for better initial experience
 * Change: renamed Fril to Rakuma and hide sold items
 * Change: abandon saving site URLs if app is force quit
+* Fix: saving Custom CSS now returns to the correct view
 
 ## 240923
 * Add: localisations for French and Japanese
