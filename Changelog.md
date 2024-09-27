@@ -2,6 +2,13 @@ General system stability improvements were made to enhance the user's experience
 
 If you are encountering a crash, please delete and reinstall the app. Thanks!
 
+## 240927
+* Add: BEX Market (Proxy)
+* Add: custom CSS to more sites
+* Add: new Reset All Except Search Terms
+* Change: default site order for better initial experience
+* Change: renamed Fril to Rakuma and hide sold items
+
 ## 240923
 * Add: localisations for French and Japanese
 * Change: automatically dismiss purchase view on success and restore
