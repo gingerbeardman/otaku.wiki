@@ -4,6 +4,7 @@ If you are encountering a crash, please delete and reinstall the app. Thanks!
 
 ## 240927
 * Add: BEX Market (Proxy)
+* Add: Xe Currency Converter (Tool)
 * Add: custom CSS to more sites
 * Add: new Reset All Except Search Terms
 * Change: default site order for better initial experience
