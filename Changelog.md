@@ -2,6 +2,9 @@ General system stability improvements were made to enhance the user's experience
 
 If you are encountering a crash, please delete and reinstall the app. Thanks!
 
+## 24XXXX
+* Add: HIMARAYA
+
 ## 241013
 * Add: NEXT USED
 * Add: note about app web cache management
