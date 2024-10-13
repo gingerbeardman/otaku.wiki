@@ -4,7 +4,7 @@ If you are encountering a crash, please delete and reinstall the app. Thanks!
 
 ## 241013
 * Add: NEXT USED
-* Add: note about cache
+* Add: note about app web cache management
 * Fix: issue with stale URLs after reordering tabs
 
 ## 240927
