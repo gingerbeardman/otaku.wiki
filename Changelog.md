@@ -2,6 +2,11 @@ General system stability improvements were made to enhance the user's experience
 
 If you are encountering a crash, please delete and reinstall the app. Thanks!
 
+## 241013
+* Add: NEXT USED
+* Add: note about cache
+* Fix: issue with stale URLs after reordering tabs
+
 ## 240927
 * Add: BEX Market (Proxy)
 * Add: Xe Currency Converter (Tool)
